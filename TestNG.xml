@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+    <class name="com.ecommerce.BaseTest"/>
+    <class name="com.ecommerce.FirstSeleniumTest"/>
+      <class name="com.ecommerce.LoginTest"/>
+      <class name="com.ecommerce.InvalidLoginTest"/>
+      <class name="com.ecommerce.ProductTest"/>
+      <class name="com.ecommerce.CartTest"/>
+      <class name="com.ecommerce.LogoutTest"/>
+      
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
